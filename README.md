@@ -54,20 +54,6 @@ Matplotlib / Seaborn (для визуализации)
 
 Jupyter Notebook / PyCharm
 
-🚀 Запуск проекта
-
-Клонируйте репозиторий:
-
-git clone https://github.com/username/nyc-taxi-analysis.git
-
-
-Установите зависимости (если есть requirements.txt):
-
-pip install -r requirements.txt
-
-
-Запустите анализ в Jupyter Notebook или выполните скрипт .py.
-
 📈 Результаты
 
 Выделены районы с наибольшим количеством поездок.
